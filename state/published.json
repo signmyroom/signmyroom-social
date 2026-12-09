@@ -1993,6 +1993,20 @@
       "instagram": "18135634165827247",
       "instagram_tag_error": "GET /821604596112747/products: HTTP 400 -- GraphMethodException code=100 subcode=33 msg=\"Unsupported get request. Object with ID '821604596112747' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\" user_msg=None",
       "media_url": "https://raw.githubusercontent.com/signmyroom/signmyroom-social/main/queue/2026-12-08/r1900_sohilarious_20261208.mp4"
+    },
+    "2026-12-09-post-0700": {
+      "at": "2026-12-09T18:50:41.065265+00:00",
+      "facebook": "1975810396734773",
+      "instagram_error": "POST /17841461497705995/media_publish: HTTP 500 -- OAuthException code=2 subcode=None msg='An unexpected error has occurred. Please retry your request later.' user_msg=None",
+      "instagram_tag_error": "GET /821604596112747/products: HTTP 400 -- GraphMethodException code=100 subcode=33 msg=\"Unsupported get request. Object with ID '821604596112747' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\" user_msg=None",
+      "media_url": "https://raw.githubusercontent.com/signmyroom/signmyroom-social/main/queue/2026-12-09/r0700_coffeecat_20261209.mp4"
+    },
+    "2026-12-09-post-1300": {
+      "at": "2026-12-09T18:52:17.717783+00:00",
+      "facebook": "1818028952601152",
+      "instagram": "17920947627552068",
+      "instagram_tag_error": "GET /821604596112747/products: HTTP 400 -- GraphMethodException code=100 subcode=33 msg=\"Unsupported get request. Object with ID '821604596112747' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\" user_msg=None",
+      "media_url": "https://raw.githubusercontent.com/signmyroom/signmyroom-social/main/queue/2026-12-09/r1300_cleaningroom_20261209.mp4"
     }
   }
 }
