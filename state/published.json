@@ -2049,6 +2049,13 @@
       "instagram": "17876193741647938",
       "instagram_tag_error": "GET /821604596112747/products: HTTP 400 -- GraphMethodException code=100 subcode=33 msg=\"Unsupported get request. Object with ID '821604596112747' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\" user_msg=None",
       "media_url": "https://raw.githubusercontent.com/signmyroom/signmyroom-social/main/queue/2026-12-13/r1300_lackofplanning_20261213.mp4"
+    },
+    "2026-12-13-post-1900": {
+      "at": "2026-12-14T05:54:50.058292+00:00",
+      "facebook_error": "rupload video-upload: HTTP 400 -- None code=None subcode=None msg=None user_msg=None",
+      "instagram_error": "POST /17841461497705995/media: HTTP 500 -- OAuthException code=1 subcode=None msg='An unknown error has occurred.' user_msg=None",
+      "instagram_tag_error": "GET /821604596112747/products: HTTP 400 -- GraphMethodException code=100 subcode=33 msg=\"Unsupported get request. Object with ID '821604596112747' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\" user_msg=None",
+      "media_url": "https://raw.githubusercontent.com/signmyroom/signmyroom-social/main/queue/2026-12-13/r1900_longwalks_20261213.mp4"
     }
   }
 }
