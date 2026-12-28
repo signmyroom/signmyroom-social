@@ -2357,6 +2357,13 @@
       "instagram": "18122647351817657",
       "instagram_tag_error": "GET /821604596112747/products: HTTP 400 -- GraphMethodException code=100 subcode=33 msg=\"Unsupported get request. Object with ID '821604596112747' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\" user_msg=None",
       "media_url": "https://raw.githubusercontent.com/signmyroom/signmyroom-social/main/queue/2026-12-27/r1900_forgetthedog_20261227.mp4"
+    },
+    "2026-12-28-post-0700": {
+      "at": "2026-12-28T12:16:10.961861+00:00",
+      "facebook": "1223416443700986",
+      "instagram": "18258223072311722",
+      "instagram_tag_error": "GET /821604596112747/products: HTTP 400 -- GraphMethodException code=100 subcode=33 msg=\"Unsupported get request. Object with ID '821604596112747' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\" user_msg=None",
+      "media_url": "https://raw.githubusercontent.com/signmyroom/signmyroom-social/main/queue/2026-12-28/r0700_coffeesarcasm_20261228.mp4"
     }
   }
 }
